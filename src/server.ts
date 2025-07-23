@@ -31,6 +31,13 @@ app.delete('/product/:id',(req:Request,res:Response)=>{
     res.json({message:`product at${id}deleted successfully`})
 })
 
+
+
+//serving static files
+app.use(express.static('public'))
+
+
+
 app.listen(3000,()=>{
     console.log("server run on port 3000 in express framwork")
 })
